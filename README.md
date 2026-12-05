@@ -2,8 +2,10 @@
 
 [![CI](https://github.com/joaofrancowork/multi-agent-sales-assistant/actions/workflows/ci.yml/badge.svg)](https://github.com/joaofrancowork/multi-agent-sales-assistant/actions/workflows/ci.yml)
 ![Python](https://img.shields.io/badge/python-3.11%20%7C%203.12-black)
-![Coverage](https://img.shields.io/badge/coverage-99%25-black)
 ![License](https://img.shields.io/badge/license-MIT-black)
+
+> **Origin.** A standalone version of the prospecting pipeline I run at [ELEVA](https://www.eleva-ai.pt), where it researched and scored 199 Portuguese SMEs. Rebuilt with fictional data so it can be public.
+> Built in November 2026 with Claude Code as a pair programmer: I set the problem, design and evaluation, reviewed the code and ran every experiment on my own machine. Open [issues](https://github.com/joaofrancowork/multi-agent-sales-assistant/issues) list what comes next.
 
 Three Claude agents that do B2B prospecting the way a careful SDR would: **research** a
 company with tools, **qualify** it against an ideal customer profile, and **draft** a short,
@@ -131,7 +133,7 @@ src/sales_agents/
 ## Roadmap
 
 - [ ] Publish Claude Opus 5.5 vs Sonnet 5.5 vs Haiku 5.5 results (quality, cost, latency)
-- [ ] Prompt caching for the shared system prompts and ICP
+- [x] Prompt caching for the shared system prompts and ICP
 - [ ] Real data adapters: business registry, web fetch, reviews API
 - [ ] Web review queue with approve / edit / reject that feeds back into the eval set
 - [ ] Message Batches for overnight runs at half the cost
